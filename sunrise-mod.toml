@@ -1,0 +1,11 @@
+id = "place_it"
+name = "Place It"
+version = "1.0.0"
+description = "Animations for placing, mining and breaking blocks."
+authors = ["Havefish"]
+license = "MIT"
+side = "client"
+
+[native]
+game = "26.3"
+sunrise = "7a34d592d5da792abe8a003eaab564f2711a83fb"

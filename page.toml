@@ -1,0 +1,14 @@
+summary = "Animations for placing, mining and breaking blocks."
+description = """
+Place It adds simple animations to the blocks you interact with. Placed blocks bounce into position, blocks you are mining wobble and squash, and broken blocks pop, spin and shrink away.
+
+- Grass blocks keep their dirt sides, with grass coloured to match the biome
+- Plants and other see-through blocks keep their transparent areas
+- Client-side only: the animations never change your world
+
+The real block stays visible during the place and mining animations, so those are drawn slightly larger than the block.
+"""
+
+[[screenshots]]
+path = "page/screenshot.png"
+caption = "Place It in game"
